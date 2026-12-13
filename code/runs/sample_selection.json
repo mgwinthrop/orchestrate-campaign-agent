@@ -1,0 +1,11 @@
+{
+  "description": "Final run per worked-sample case, plus earlier attempts kept for regression replay. Paths are relative to this file.",
+  "final": {
+    "case_01": "case_01",
+    "case_03": "case_03"
+  },
+  "earlier": [
+    {"case_id": "case_03", "run": "case_03_attempt1", "expected_status": "fail",
+     "note": "Tolerance computed from the non-bookable cohort (secondary-report_45) before the eligible-scope prompt fix."}
+  ]
+}

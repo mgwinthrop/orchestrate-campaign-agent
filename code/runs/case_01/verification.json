@@ -1,0 +1,347 @@
+{
+  "checks": [
+    {
+      "check": "budget reconciles",
+      "ok": true,
+      "detail": "allocations 165.00 + unallocated 15.00 vs budget 180.00"
+    },
+    {
+      "check": "no negative amounts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: scope belongs to case and is bookable",
+      "ok": true,
+      "detail": "eligible=1 (source scope_110)"
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: campaign ad of this client",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: within ad limit ad-limit_01",
+      "ok": true,
+      "detail": "limit $55, effective 2026-06-05"
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: primary confirmed at cutoff",
+      "ok": true,
+      "detail": "cost per outcome 9.0 (confirmed)"
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: secondary confirmed and meets limit",
+      "ok": true,
+      "detail": "seven_day_uninstall_rate 1/25 = 4.0% <= 10.0 (confirmed)"
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: justifying report outcome-report_04 available at cutoff",
+      "ok": true,
+      "detail": "reported 2026-05-29, as_of 2026-06-05"
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: justifying report secondary-report_02 available at cutoff",
+      "ok": true,
+      "detail": "reported 2026-06-03, as_of 2026-06-05"
+    },
+    {
+      "check": "ad_12 @ scope_110 $55: justifying reports cited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ad_13 @ scope_29 $110: scope belongs to case and is bookable",
+      "ok": true,
+      "detail": "eligible=1 (source scope_29)"
+    },
+    {
+      "check": "ad_13 @ scope_29 $110: campaign ad of this client",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ad_13 @ scope_29 $110: primary confirmed at cutoff",
+      "ok": true,
+      "detail": "cost per outcome 6.0 (confirmed)"
+    },
+    {
+      "check": "ad_13 @ scope_29 $110: secondary confirmed and meets limit",
+      "ok": true,
+      "detail": "seven_day_uninstall_rate 1/30 = 3.33% <= 10.0 (confirmed)"
+    },
+    {
+      "check": "ad_13 @ scope_29 $110: justifying report outcome-report_06 available at cutoff",
+      "ok": true,
+      "detail": "reported 2026-05-30, as_of 2026-06-05"
+    },
+    {
+      "check": "ad_13 @ scope_29 $110: justifying report secondary-report_03 available at cutoff",
+      "ok": true,
+      "detail": "reported 2026-06-04, as_of 2026-06-05"
+    },
+    {
+      "check": "ad_13 @ scope_29 $110: justifying reports cited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scope_110: total $55 within scope cap",
+      "ok": true,
+      "detail": "cap $70"
+    },
+    {
+      "check": "scope_29: total $110 within scope cap",
+      "ok": true,
+      "detail": "cap $110"
+    },
+    {
+      "check": "cited scope_110 exists and was available at cutoff",
+      "ok": true,
+      "detail": "scope reported n/a"
+    },
+    {
+      "check": "cited scope_29 exists and was available at cutoff",
+      "ok": true,
+      "detail": "scope reported n/a"
+    },
+    {
+      "check": "cited ad-limit_01 exists and was available at cutoff",
+      "ok": true,
+      "detail": "ad_limit reported 2026-06-05"
+    },
+    {
+      "check": "cited delivery_02 exists and was available at cutoff",
+      "ok": true,
+      "detail": "delivery reported 2026-05-26"
+    },
+    {
+      "check": "cited outcome-report_04 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-05-29"
+    },
+    {
+      "check": "cited secondary-report_02 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-06-03"
+    },
+    {
+      "check": "cited delivery_01 exists and was available at cutoff",
+      "ok": true,
+      "detail": "delivery reported 2026-05-26"
+    },
+    {
+      "check": "cited outcome-report_02 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-05-29"
+    },
+    {
+      "check": "cited secondary-report_01 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-06-03"
+    },
+    {
+      "check": "cited ab-test_01 exists and was available at cutoff",
+      "ok": true,
+      "detail": "comparison reported 2026-06-03"
+    },
+    {
+      "check": "cited delivery_03 exists and was available at cutoff",
+      "ok": true,
+      "detail": "delivery reported 2026-05-27"
+    },
+    {
+      "check": "cited outcome-report_06 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-05-30"
+    },
+    {
+      "check": "cited secondary-report_03 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-06-04"
+    },
+    {
+      "check": "cited delivery_04 exists and was available at cutoff",
+      "ok": true,
+      "detail": "delivery reported 2026-05-31"
+    },
+    {
+      "check": "cited outcome-report_08 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-06-03"
+    },
+    {
+      "check": "cited secondary-report_04 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-06-05"
+    },
+    {
+      "check": "cited video-segment_01 exists and was available at cutoff",
+      "ok": true,
+      "detail": "video_segment reported 2026-05-28"
+    },
+    {
+      "check": "cited video-segment_02 exists and was available at cutoff",
+      "ok": true,
+      "detail": "video_segment reported 2026-05-28"
+    },
+    {
+      "check": "evidence_refs[0] case_01: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[1] scope_110: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[2] scope_29: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[3] ad-limit_01: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[4] delivery_02: detail figures match the cited record",
+      "ok": false,
+      "detail": "25 not in delivery_02 (appears in ab-test_01, outcome-report_01, outcome-report_03, secondary-report_01, secondary-report_02)"
+    },
+    {
+      "check": "evidence_refs[5] outcome-report_04: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[6] secondary-report_02: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[7] delivery_01: detail figures match the cited record",
+      "ok": false,
+      "detail": "25 not in delivery_01 (appears in ab-test_01, outcome-report_01, outcome-report_03, secondary-report_01, secondary-report_02)"
+    },
+    {
+      "check": "evidence_refs[8] outcome-report_02: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[9] secondary-report_01: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[10] ab-test_01: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[11] delivery_03: detail figures match the cited record",
+      "ok": false,
+      "detail": "30 not in delivery_03 (appears in outcome-report_05, secondary-report_03)"
+    },
+    {
+      "check": "evidence_refs[12] outcome-report_06: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[13] secondary-report_03: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[14] delivery_04: detail figures match the cited record",
+      "ok": false,
+      "detail": "28 not in delivery_04 (appears in outcome-report_07, secondary-report_04)"
+    },
+    {
+      "check": "evidence_refs[15] outcome-report_08: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[16] secondary-report_04: detail figures match the cited record",
+      "ok": false,
+      "detail": "6 not in secondary-report_04 (appears in ab-test_01, outcome-report_02, outcome-report_06)"
+    },
+    {
+      "check": "evidence_refs[17] video-segment_01: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[18] video-segment_02: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_12 @ scope_110: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_13 @ scope_110: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_12 @ scope_29: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_13 @ scope_29: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "comparisons[0] ab-test_01: completed and visible at cutoff",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "comparisons[0]: arms match records",
+      "ok": true,
+      "detail": "recorded arms ['arm_01', 'arm_02']"
+    },
+    {
+      "check": "comparisons[1] proposed: design complete",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "creative[0] 00:00–00:02.5: inside the 10.01s video",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "sample_differences": [
+    {
+      "topic": "creative references",
+      "ours": [
+        "00:00–00:02.5"
+      ],
+      "sample": [
+        "00:03–00:04"
+      ]
+    },
+    {
+      "topic": "sources the plan cites that the sample does not",
+      "ours": [
+        "delivery_01",
+        "delivery_02",
+        "delivery_03",
+        "outcome-report_08",
+        "scope_110",
+        "video-segment_01"
+      ],
+      "sample": null
+    }
+  ]
+}

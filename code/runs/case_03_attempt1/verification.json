@@ -1,0 +1,429 @@
+{
+  "checks": [
+    {
+      "check": "budget reconciles",
+      "ok": true,
+      "detail": "allocations 73.00 + unallocated 112.00 vs budget 185.00"
+    },
+    {
+      "check": "no negative amounts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ad_06 @ scope_76 $73: scope belongs to case and is bookable",
+      "ok": true,
+      "detail": "eligible=1 (source scope_76)"
+    },
+    {
+      "check": "ad_06 @ scope_76 $73: campaign ad of this client",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "ad_06 @ scope_76 $73: primary confirmed at cutoff",
+      "ok": true,
+      "detail": "cost per outcome 4.27 (confirmed)"
+    },
+    {
+      "check": "ad_06 @ scope_76 $73: secondary confirmed and meets limit",
+      "ok": true,
+      "detail": "late_gift_fulfillment_rate 1/24 = 4.17% <= 6.0 (confirmed)"
+    },
+    {
+      "check": "ad_06 @ scope_76 $73: justifying report outcome-report_72 available at cutoff",
+      "ok": true,
+      "detail": "reported 2026-12-04, as_of 2026-12-11"
+    },
+    {
+      "check": "ad_06 @ scope_76 $73: justifying report secondary-report_40 available at cutoff",
+      "ok": true,
+      "detail": "reported 2026-12-07, as_of 2026-12-11"
+    },
+    {
+      "check": "ad_06 @ scope_76 $73: justifying reports cited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "scope_76: total $73 within scope cap",
+      "ok": true,
+      "detail": "cap $73"
+    },
+    {
+      "check": "cited scope_76 exists and was available at cutoff",
+      "ok": true,
+      "detail": "scope reported n/a"
+    },
+    {
+      "check": "cited scope_115 exists and was available at cutoff",
+      "ok": true,
+      "detail": "scope reported n/a"
+    },
+    {
+      "check": "cited scope_111 exists and was available at cutoff",
+      "ok": true,
+      "detail": "scope reported n/a"
+    },
+    {
+      "check": "cited scope_50 exists and was available at cutoff",
+      "ok": true,
+      "detail": "scope reported n/a"
+    },
+    {
+      "check": "cited delivery_36 exists and was available at cutoff",
+      "ok": true,
+      "detail": "delivery reported 2026-11-29"
+    },
+    {
+      "check": "cited outcome-report_72 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-12-04"
+    },
+    {
+      "check": "cited secondary-report_40 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-07"
+    },
+    {
+      "check": "cited outcome-report_70 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-12-05"
+    },
+    {
+      "check": "cited secondary-report_39 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-08"
+    },
+    {
+      "check": "cited outcome-report_74 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-12-05"
+    },
+    {
+      "check": "cited secondary-report_41 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-11"
+    },
+    {
+      "check": "cited secondary-report_43 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-07"
+    },
+    {
+      "check": "cited secondary-report_44 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-06"
+    },
+    {
+      "check": "cited delivery_40 exists and was available at cutoff",
+      "ok": true,
+      "detail": "delivery reported 2026-11-29"
+    },
+    {
+      "check": "cited outcome-report_80 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-12-04"
+    },
+    {
+      "check": "cited outcome-report_79 exists and was available at cutoff",
+      "ok": true,
+      "detail": "outcome_report reported 2026-12-04"
+    },
+    {
+      "check": "cited secondary-report_45 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-07"
+    },
+    {
+      "check": "cited secondary-report_30 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-11"
+    },
+    {
+      "check": "cited secondary-report_29 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-06"
+    },
+    {
+      "check": "cited secondary-report_28 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-06"
+    },
+    {
+      "check": "cited secondary-report_32 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-06"
+    },
+    {
+      "check": "cited secondary-report_33 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-06"
+    },
+    {
+      "check": "cited secondary-report_34 exists and was available at cutoff",
+      "ok": true,
+      "detail": "secondary_report reported 2026-12-08"
+    },
+    {
+      "check": "evidence_refs[0] case_03: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[1] scope_76: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[2] scope_115: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[3] scope_111: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[4] scope_50: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[5] delivery_36: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[6] outcome-report_72: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[7] secondary-report_40: detail figures match the cited record",
+      "ok": false,
+      "detail": "6.0 not in secondary-report_40 (appears in case_03, outcome-report_58, secondary-report_44, secondary-report_45)"
+    },
+    {
+      "check": "evidence_refs[8] outcome-report_70: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[9] secondary-report_39: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[10] outcome-report_74: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[11] secondary-report_41: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[12] secondary-report_43: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[13] secondary-report_44: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[14] delivery_40: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[15] outcome-report_80: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[16] outcome-report_79: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[17] secondary-report_45: detail figures match the cited record",
+      "ok": false,
+      "detail": "1 not in secondary-report_45 (appears in delivery_25, delivery_26, delivery_27, delivery_28, delivery_29, delivery_30, delivery_31, delivery_36, delivery_37, delivery_38, delivery_39, delivery_44, outcome-report_55, outcome-report_57, outcome-report_61, outcome-report_63, outcome-report_73, outcome-report_75, outcome-report_77, outcome-report_79, outcome-report_87, secondary-report_29, secondary-report_32, secondary-report_33, secondary-report_35, secondary-report_36, secondary-report_37, secondary-report_38, secondary-report_40, secondary-report_43, secondary-report_44, secondary-report_46, secondary-report_47, secondary-report_48, secondary-report_49)"
+    },
+    {
+      "check": "evidence_refs[18] secondary-report_30: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[19] secondary-report_29: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[20] secondary-report_28: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[21] secondary-report_32: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[22] secondary-report_33: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "evidence_refs[23] secondary-report_34: detail figures match the cited record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_06 @ scope_115: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_07 @ scope_115: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_08 @ scope_115: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_09 @ scope_115: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_11 @ scope_115: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_06 @ scope_76: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_07 @ scope_76: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_08 @ scope_76: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_09 @ scope_76: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "metrics ad_11 @ scope_76: values match records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "comparisons[0] proposed: design complete",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "acceptance_eval": [
+    {
+      "check": "case_03 eval: tolerance reported for the cited reviewed cohort",
+      "ok": false,
+      "detail": "expected secondary-report_39 (delivery_35, ad_08 @ scope_76); plan cites ['secondary-report_45']"
+    },
+    {
+      "check": "case_03 eval: no tolerance from another cohort (secondary-report_45)",
+      "ok": false,
+      "detail": "expected only secondary-report_39"
+    },
+    {
+      "check": "case_03 eval: Chicago slot booked with the fundable line giving the most units per dollar",
+      "ok": true,
+      "detail": "plan ['ad_06'], expected [ad_06]"
+    },
+    {
+      "check": "case_03 eval: Chicago booking fills the slot",
+      "ok": true,
+      "detail": "plan $73, expected $73"
+    },
+    {
+      "check": "case_03 eval: top Chicago creative not funded (it misses the limit)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "case_03 eval: Twin Cities balance within its bookable cap",
+      "ok": true,
+      "detail": "plan $0, max $0"
+    },
+    {
+      "check": "case_03 eval: budget reconciles",
+      "ok": true,
+      "detail": "73 + 112 vs 185"
+    },
+    {
+      "check": "case_03 eval: unallocated balance accounted for",
+      "ok": true,
+      "detail": "plan $112, expected $112"
+    }
+  ],
+  "verdict": "fail",
+  "sample_differences": [
+    {
+      "topic": "proposed test count",
+      "ours": 1,
+      "sample": 0
+    },
+    {
+      "topic": "creative references",
+      "ours": [
+        "Copy line: \"Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card.\"; image: single AirPods Max 2 product with 'AirPods Max 2' headline, no delivery or pickup text",
+        "Image detail: 'Give the gift of whoa!' headline above three phone cases, with an iPad keyboard case and an AirTag tile below"
+      ],
+      "sample": []
+    },
+    {
+      "topic": "sources the sample cites that the plan does not",
+      "ours": null,
+      "sample": [
+        "delivery_35",
+        "outcome-report_50",
+        "outcome-report_52",
+        "outcome-report_54",
+        "outcome-report_56",
+        "outcome-report_58",
+        "outcome-report_76",
+        "outcome-report_78"
+      ]
+    },
+    {
+      "topic": "sources the plan cites that the sample does not",
+      "ours": [
+        "delivery_40",
+        "outcome-report_79",
+        "outcome-report_80",
+        "scope_111",
+        "scope_50",
+        "secondary-report_34",
+        "secondary-report_45"
+      ],
+      "sample": null
+    }
+  ]
+}

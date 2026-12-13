@@ -1,0 +1,26 @@
+# Submission artifacts (generated locally, uploaded to HackerRank; keep out of git)
+/log.txt
+/output.csv
+/code.zip
+/chat_transcript.zip
+/chat_transcript.md
+/agent-trace/
+/agent-trace.zip
+/submission-stage/
+
+# Local environment and caches
+__pycache__/
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Challenge dataset: clone it from HackerRank's repo, do not commit it here
+/dataset/
+
+# Full run folders (traces with prompts, outputs and usage); only the small sample-case runs are tracked
+/code/runs/*/
+!/code/runs/case_01/
+!/code/runs/case_03/
+!/code/runs/case_03_attempt1/

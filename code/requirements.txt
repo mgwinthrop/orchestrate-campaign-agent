@@ -1,0 +1,3 @@
+# Direct dependencies, pinned to the tested versions. The full pinned set is in requirements.lock.
+anthropic==2.20.0        # Messages API client (agent loop)
+imageio-ffmpeg==0.8.2    # bundled ffmpeg binary: video frames and durations
