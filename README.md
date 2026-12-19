@@ -109,3 +109,7 @@ code/.venv/bin/python code/evaluation/main.py final --selection code/runs/my-run
 - **The full scored and canary runs.** Their traces contain every prompt, model output and usage record. The reports generated from them are included.
 - **Submission artifacts and development transcripts**, such as `output.csv`, the submission zips and coding-session logs.
 - **Credentials.** The code reads `ANTHROPIC_API_KEY` or an `ant auth login` session from the environment.
+
+## License
+
+The code and documentation in this repository are released under the [MIT License](LICENSE). This does not cover the challenge dataset or problem statement, which belong to HackerRank and are not included here.
