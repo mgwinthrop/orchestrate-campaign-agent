@@ -8,7 +8,7 @@ HackerRank Orchestrate (December 2026) challenge: "Are the Campaigns Working?" B
 
 ## Status and commands
 
-The solution is complete and was submitted to the December 2026 challenge on 2026-12-13; results are pending. `README.md` gives the overview, and `code/README.md` is the authoritative solution guide: setup, the reproduce command, cost, nondeterminism, and the slice-by-slice development history.
+The solution is complete. It was submitted to the December 2026 challenge on 2026-12-13 and finished #460 of 4,448 with 71.3/100 (output CSV 23.3/30, code zip 24.3/30, AI interview 14.7/30, chat transcript 9.0/10). `README.md` gives the overview, and `code/README.md` is the authoritative solution guide: setup, the reproduce command, cost, nondeterminism, and the slice-by-slice development history.
 
 - `code/main.py`: batch agent entry point (run ledger, retries, `--resume`, model routing, spend cap). It writes `./output.csv` only after every case has a valid selected plan.
 - `code/campaign_agent/`: evidence retrieval with the `as_of` cutoff (`evidence.py`), case-bound tools (`tools.py`), the Messages API tool loop and system prompt (`agent.py`), code-computed output (`output.py`), and the independent verifier (`verify.py`, `detail_check.py`).

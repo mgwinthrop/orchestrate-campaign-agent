@@ -4,11 +4,19 @@ My solution to **"Are the Campaigns Working?"**, the December 2026 HackerRank Or
 
 ## Result
 
-- **Submitted on 13 December 2026.** Official results are due on 15 December 2026 and will be added here when they are out.
+- **Final result: ranked #460 of 4,448 participants (top 11%), with a score of 71.3 / 100.** The winning score was 88.1.
+
+  | Part | Score |
+  |---|---|
+  | Output CSV (the 500 plans) | 23.3 / 30 |
+  | Code zip | 24.3 / 30 |
+  | AI interview | 14.7 / 30 |
+  | Chat transcript | 9.0 / 10 |
+
 - **500 plans**, one for every scored request. Every plan passed the evaluator: 500 pass, 0 fail, 0 incomplete. The independent rule check ran 12,141 rule results across those plans, and no plan failed it. See [`code/evaluation/evaluation.md`](code/evaluation/evaluation.md).
 - **Model cost:** $63.97 at list prices for the full run, about $0.128 per request. That covers 2,050 billed model requests on `claude-opus-5-5`, across 580 attempts: 500 final ones and 80 that were superseded or failed. See [`code/evaluation/usage_report.md`](code/evaluation/usage_report.md).
 
-The evaluator's verdicts show that the plans follow the rules. They do not show the official score.
+The evaluator's verdicts show that the plans follow the challenge's hard rules. The official Output CSV score was 23.3 / 30, so passing every rule check here did not mean full marks from the official scoring.
 
 ## Architecture
 
